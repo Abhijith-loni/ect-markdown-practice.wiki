@@ -8,3 +8,5 @@ unordered bullets:
 ordered bullets:
 1. this is one
 1. this is second
+
+![pure black wallpaper](https://github.com/Abhijith-loni/ect-markdown-practice/blob/main/pure-black-wallpaper-159.jpg)
